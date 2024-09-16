@@ -30,10 +30,10 @@ As a junior analyst on the Cyclistic marketing analytics team, I was tasked with
 * [Prepare](https://github.com/odark007/CYCLISTIC-BIKE-SHARE-ANALYSIS/wiki/_new#2-prepare) 💻
 
 
-* Process 🛠 
+* [Process](https://github.com/odark007/CYCLISTIC-BIKE-SHARE-ANALYSIS/wiki/Home/_edit#3-process) 🛠 
 
 
-* Analyze 📊
+* [Analyze](https://github.com/odark007/CYCLISTIC-BIKE-SHARE-ANALYSIS/wiki/Home/_edit#4-analyze) 📊
 
 
 * Share 📋
@@ -90,11 +90,36 @@ Despite these limitations, the data was comprehensive enough to provide actionab
 **Guiding Questions:**
 
 What tools are being used to clean and transform the data?
+
+
 How is data integrity being ensured?
+
+
 I used Python and Excel for the data cleaning and transforming process. This involved checking for errors such as missing values, inconsistent formats (e.g., date-time fields). I also filtered the data to ensure only relevant fields were included for analysis (e.g., ride duration, member type).
 
 Data Cleaning Steps:
 
 Standardized date formats.
 I performed checks to ensure that the dataset maintained its integrity by verifying the values and removing invalid records.
+***
 
+## 4. Analyze
+****Guiding Questions:****
+
+What trends or relationships were discovered?
+
+
+How do these insights help answer the business question?
+
+
+I conducted a descriptive analysis, focusing on key differences between annual members and casual riders. The analysis revealed several patterns:
+
+The main problem: The distribution. The data confirmed that there are more members than casual users
+![Member vs Casual distribution](https://drive.google.com/file/d/1QkYwy7SobqqE2ce_LA86AdaKlNVc6HVw/view?usp=drive_link)
+
+
+
+Ride Duration: Casual riders had significantly longer ride durations, especially on weekends, compared to members who had shorter, more consistent rides.
+Peak Usage: Casual riders predominantly used the service during weekends and holidays, while annual members had a more uniform usage throughout the week, including during commuting hours.
+Bike Type Usage: Annual members tended to use classic bikes more frequently, while casual riders showed a higher preference for electric bikes.
+These insights highlighted the behavioral differences between casual and member riders and showed that casual riders were more inclined to use Cyclistic bikes for leisure activities.
