@@ -36,10 +36,10 @@ As a junior analyst on the Cyclistic marketing analytics team, I was tasked with
 * [Analyze](https://github.com/odark007/CYCLISTIC-BIKE-SHARE-ANALYSIS/wiki/Home/_edit#4-analyze) 📊
 
 
-* Share 📋
+* [Share](https://github.com/odark007/CYCLISTIC-BIKE-SHARE-ANALYSIS/wiki/Home/_edit#5-share) 📋
 
 
-* Act 🧗‍♀️
+* [Act](https://github.com/odark007/CYCLISTIC-BIKE-SHARE-ANALYSIS/wiki/Home/_edit#6-act) 🧗‍♀️
 
 ***
 
@@ -142,5 +142,41 @@ Seasonal pattern: The winter season sees a sharp drop in users activities compar
 Day of the week: this visualization attempts to see how our clients use the services on a weekly basis. Causal riders tend to prefer the weekends, while annual members have a steady riding behaviour.
 
 ![Slide13](https://github.com/user-attachments/assets/721f6317-3dc9-4899-a60c-0dbee93dfbb0)
+
+***
+## 5. Share
+**Guiding Questions:**
+
+How do the findings relate to the original question?
+
+
+What is the best way to communicate the findings?
+
+
+To present the findings effectively, I used R Studio for data visualizations, illustrating the differences in ride duration, usage patterns between casual riders and annual members. The visualizations included:
+
+* A comparison of ride durations between casual and annual riders.
+* An analysis of seasonal behavior.
+* A comparison in weekly usage.
+
+
+These visuals, along with a clear narrative, were shared with Lily Moreno and the Cyclistic executive team to help them understand how casual riders behave differently from members. This informed the next steps in marketing strategy development.
+
+***
+## 6. Act
+
+**Guiding Questions:**
+
+What are the final recommendations based on the analysis?
+How can Cyclistic apply these insights?
+Based on the analysis, I made the following key recommendations:
+
+Target Leisure Riders with Special Membership Offers: Since casual riders use bikes mainly on weekends and holidays, marketing campaigns should focus on promoting the value of memberships for leisure purposes (e.g., free weekend rides for annual members).
+
+Introduce Flexible Membership Plans: To convert casual riders, Cyclistic can introduce monthly or quarterly membership plans to reduce the commitment barrier. A "Weekend Pass" membership plan could also attract frequent casual riders.
+
+Incentivize Electric Bike Usage for Members: Casual riders show a strong preference for electric bikes. Introducing electric-bike-based membership perks or discounts could attract casual riders who enjoy the convenience of these bikes.
+
+
 
 
