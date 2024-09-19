@@ -115,8 +115,14 @@ How do these insights help answer the business question?
 I conducted a descriptive analysis, focusing on key differences between annual members and casual riders. The analysis revealed several patterns:
 
 The main problem: The distribution. The data confirmed that there are more members than casual users
-![Member vs Casual distribution](https://drive.google.com/file/d/1QkYwy7SobqqE2ce_LA86AdaKlNVc6HVw/view?usp=drive_link)
 
+![Slide6](https://github.com/user-attachments/assets/78326e09-b0b2-4676-b146-4b9e78966779)
+
+
+Ride type: Next going into the ride type by splitting them up shows give us the visuals below. This helps with clearly seeing the Casual users more clearly.
+
+
+![Slide7](https://github.com/user-attachments/assets/9829acce-4d6b-47b7-8247-0a4f28c3c4dc)
 
 
 Ride Duration: Casual riders had significantly longer ride durations, especially on weekends, compared to members who had shorter, more consistent rides.
