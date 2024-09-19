@@ -168,14 +168,24 @@ These visuals, along with a clear narrative, were shared with Lily Moreno and th
 **Guiding Questions:**
 
 What are the final recommendations based on the analysis?
+
+
 How can Cyclistic apply these insights?
+
+
 Based on the analysis, I made the following key recommendations:
 
-Target Leisure Riders with Special Membership Offers: Since casual riders use bikes mainly on weekends and holidays, marketing campaigns should focus on promoting the value of memberships for leisure purposes (e.g., free weekend rides for annual members).
+1. Target Leisure Riders with Special Membership Offers: Since casual riders use bikes mainly on weekends and holidays, marketing campaigns should focus on promoting the value of memberships for leisure purposes (e.g., free weekend rides for annual members).
 
-Introduce Flexible Membership Plans: To convert casual riders, Cyclistic can introduce monthly or quarterly membership plans to reduce the commitment barrier. A "Weekend Pass" membership plan could also attract frequent casual riders.
+2. Create Promotional Campaigns Targeting Leisure Riders: Casual riders tend to use bikes primarily on weekends and during events. Promotional campaigns should highlight the advantages of annual memberships, particularly for leisure users, by emphasizing the ease of access to bikes during high-demand times. Offering annual members prioritized access during weekends or major city events could also increase the perceived value of membership.
 
-Incentivize Electric Bike Usage for Members: Casual riders show a strong preference for electric bikes. Introducing electric-bike-based membership perks or discounts could attract casual riders who enjoy the convenience of these bikes.
+3. Introduce a New Membership Tier for Longer Rides: Casual riders typically take longer rides compared to annual members. Cyclistic could create a specialized membership tier that allows for longer ride durations, catering to those who use bikes for leisure and exploration. This option would appeal to casual riders who enjoy extended trips but may find current ride limits restrictive.
+
+4. Introduce Monthly or Seasonal Membership Options: Some casual riders may be hesitant to commit to a full-year membership. Cyclistic should introduce flexible membership plans, such as monthly or seasonal options, allowing casual riders to experience the benefits of membership without a long-term commitment. This approach would act as a trial period, giving riders a taste of the perks of being a member before committing to a year-long plan.
+
+5. Allow Members to Reserve Bikes in Advance: To enhance the value proposition of an annual membership, Cyclistic could implement a feature that allows members to reserve bikes at key stations during peak times (e.g., rush hours, events). This ensures that members always have access to bikes when they need them most, providing an additional layer of convenience and exclusivity that casual riders do not have.
+
+6. Geotargeting and Time-Based Ads for Casual Riders: Cyclistic should implement targeted advertising campaigns aimed at casual riders, using geolocation and time-based ads. For example, running ads during weekends or in areas of the city with high casual rider activity could showcase the benefits of annual membership, such as unlimited rides and potential cost savings. Highlighting these benefits during peak casual riding times would help attract riders who may be ready to transition to an annual plan.
 
 
 
