@@ -124,8 +124,23 @@ Ride type: Next going into the ride type by splitting them up shows give us the 
 
 ![Slide7](https://github.com/user-attachments/assets/9829acce-4d6b-47b7-8247-0a4f28c3c4dc)
 
+`Acquiring a new customer can cost five times more than retaining an existing customer.
+Increasing customer retention by 5% can increase profits from 25-95%.
+The success rate of selling to a customer you already have is 60-70%, while the success rate of selling to a new customer is 5-20% — Harvard Business Review`
 
-Ride Duration: Casual riders had significantly longer ride durations, especially on weekends, compared to members who had shorter, more consistent rides.
-Peak Usage: Casual riders predominantly used the service during weekends and holidays, while annual members had a more uniform usage throughout the week, including during commuting hours.
-Bike Type Usage: Annual members tended to use classic bikes more frequently, while casual riders showed a higher preference for electric bikes.
-These insights highlighted the behavioral differences between casual and member riders and showed that casual riders were more inclined to use Cyclistic bikes for leisure activities.
+
+Average ride duration: Following this metric, Single rid users share similar duration as annual members, while Day Pass users paint a different picture.
+
+![Slide10](https://github.com/user-attachments/assets/7775c1a2-f872-46e5-a9e8-0b26b43b2c39)
+
+
+Seasonal pattern: The winter season sees a sharp drop in users activities compared to the reaming three seasons with summers seeing peak activities.
+
+![Slide11](https://github.com/user-attachments/assets/dde24ef5-51e3-4fca-8cf1-03f6c483dcf3)
+
+
+Day of the week: this visualization attempts to see how our clients use the services on a weekly basis. Causal riders tend to prefer the weekends, while annual members have a steady riding behaviour.
+
+![Slide13](https://github.com/user-attachments/assets/721f6317-3dc9-4899-a60c-0dbee93dfbb0)
+
+
