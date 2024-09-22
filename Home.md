@@ -8,6 +8,8 @@ Junior Data Analyst
 
 Date: 18th September 2024
 
+Watch [YouTube presentation](https://youtu.be/G7XFwCgs8BQ)
+
 
 ***
 
