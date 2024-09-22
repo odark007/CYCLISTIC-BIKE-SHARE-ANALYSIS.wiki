@@ -190,3 +190,6 @@ Based on the analysis, I made the following key recommendations:
 
 
 See PowerPoint presentation on [Google Slides](https://docs.google.com/presentation/d/1y4w3fK23XEtqmqurm-mY2wQ4SLk34rlKuO8nISrVBFw/edit?usp=sharing)
+
+
+Watch [YouTube presentation](https://youtu.be/G7XFwCgs8BQ)
